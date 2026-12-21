@@ -1,13 +1,21 @@
-# Cactus Bloom Tracker
+# Prickly pear farm tracker
 
-Track cactus collections and flowering events.
+Farm dashboard for a prickly pear plantation in Morocco: tasks, zones, budget and risks.
+
+**[Open the live demo](https://ghostland-dev.github.io/cactus-bloom-tracker/)**
+
+![Screenshot of Prickly pear farm tracker](docs/screenshot.png)
+
+The interface is in French. This is a front-end prototype: the names, figures and offers on its pages are sample data.
 
 ## Features
 
-- Plant collection
-- Bloom history
+- Daily, weekly and monthly tasks
+- Plantation zones and varieties
+- Budget calculator
+- Project timeline and risk table
 
-## Tech Stack
+## Tech stack
 
 - Vite
 - React
@@ -17,7 +25,7 @@ Track cactus collections and flowering events.
 - TanStack Query
 - React Router
 
-## Getting Started
+## Getting started
 
 ```bash
 git clone https://github.com/ghostland-dev/cactus-bloom-tracker.git
@@ -32,15 +40,10 @@ Other scripts:
 - `npm run lint`: eslint .
 - `npm run preview`: vite preview
 
-## Deploy
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fghostland-dev%2Fcactus-bloom-tracker)
-
-Click the button to deploy your own copy on Vercel in one step.
-
 ## Author
 
-**Ismail.M**, Software Engineer & DevOps
+**Ismail Mouyahada**, software and DevOps engineer
 
-- GitHub: [@ghostland-dev](https://github.com/ghostland-dev)
-- Website: [ismail-mouyahada.com](https://www.ismail-mouyahada.com)
+- [GitHub](https://github.com/ghostland-dev)
+- [LinkedIn](https://www.linkedin.com/in/ismail-mouyahada/)
+- [Website](https://www.ismail-mouyahada.com)
